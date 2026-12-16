@@ -1,0 +1,67 @@
+{
+ "owners": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2
+ ],
+ "K": 1,
+ "quotient": false,
+ "sat": true,
+ "seconds": 22.12,
+ "vars": 16865,
+ "clauses": 89462,
+ "cnf_sha256": "f014d6fc822bd22f3918e4e89fca60303ac4b65fadbc5bb4aa22aab8b0c34a17",
+ "solver": "cadical",
+ "succ": [
+  [
+   0,
+   2
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   4,
+   6
+  ]
+ ],
+ "util": [
+  [
+   4,
+   3,
+   2,
+   1
+  ],
+  [
+   4,
+   1,
+   3,
+   2
+  ],
+  [
+   2,
+   4,
+   1,
+   3
+  ]
+ ],
+ "NE_count_model": 1,
+ "T": 4,
+ "wall_seconds": 22.26
+}

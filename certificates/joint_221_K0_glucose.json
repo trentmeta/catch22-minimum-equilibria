@@ -1,0 +1,17 @@
+{
+ "owners": [
+  0,
+  0,
+  1,
+  1,
+  2
+ ],
+ "K": 0,
+ "quotient": false,
+ "sat": false,
+ "seconds": 17.62,
+ "vars": 7676,
+ "clauses": 36490,
+ "cnf_sha256": "58671bc3a3b9f8b894fb700d9c0e8a0fe3f13fda4bfa70381ec28535cb166de3",
+ "solver": "glucose"
+}

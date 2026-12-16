@@ -1,0 +1,95 @@
+{
+ "objective_NE": 3.0,
+ "bound": 3.0,
+ "m": 5,
+ "owners": [
+  0,
+  0,
+  0,
+  1,
+  2
+ ],
+ "T": 4,
+ "status": "OPTIMAL",
+ "seconds": 68.0,
+ "require_all_terminals": true,
+ "require_all_positions": false,
+ "distinct_moves": false,
+ "succ": [
+  [
+   2,
+   0
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "util": [
+  [
+   4,
+   3,
+   2,
+   1
+  ],
+  [
+   2,
+   3,
+   1,
+   4
+  ],
+  [
+   3,
+   1,
+   4,
+   2
+  ]
+ ],
+ "outcomes": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  2,
+  2,
+  0,
+  2,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "_annotation": "ANNOTATION (final review): this run required ONLY terminal 0 realized (require_terminals=[0]); the legacy field require_all_terminals=true is misleading and superseded by this note. Witness realizes terminals {0,2}. See docs/WRITEUP.md section 3."
+}

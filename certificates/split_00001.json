@@ -1,0 +1,18 @@
+{
+ "objective_NE": null,
+ "bound": 0.0,
+ "m": 5,
+ "owners": [
+  0,
+  0,
+  0,
+  0,
+  1
+ ],
+ "T": 4,
+ "status": "INFEASIBLE",
+ "seconds": 5.58,
+ "require_all_terminals": true,
+ "require_all_positions": false,
+ "distinct_moves": false
+}

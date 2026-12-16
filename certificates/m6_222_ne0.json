@@ -1,0 +1,20 @@
+{
+ "objective_NE": null,
+ "bound": 0.0,
+ "m": 6,
+ "owners": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2
+ ],
+ "T": 4,
+ "status": "INFEASIBLE",
+ "seconds": 775.68,
+ "require_all_terminals": true,
+ "require_all_positions": false,
+ "distinct_moves": false,
+ "_annotation": "ANNOTATION (final review): INFEASIBLE refers to the capped problem #NE<=0 with slot symmetry succ[v][0]<=succ[v][1], seed 11, 4 workers, hint from witnesses/cpmin_m6.json (legacy JSON omitted ne_cap/symmetry/seed/hint). It does NOT mean class S(0,0,1,1,2,2;4) is empty. See docs/WRITEUP.md section 6."
+}

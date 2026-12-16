@@ -1,0 +1,19 @@
+{
+ "owners": [
+  0,
+  0,
+  1,
+  1,
+  2,
+  2
+ ],
+ "K": 0,
+ "quotient": false,
+ "sat": false,
+ "seconds": 233.83,
+ "vars": 16802,
+ "clauses": 89338,
+ "cnf_sha256": "bcbf01fe2c7234ba8060558dacfa092bf57dd3318a8ce38d8faceddfcb2000f8",
+ "solver": "cadical",
+ "wall_seconds": 233.98
+}
