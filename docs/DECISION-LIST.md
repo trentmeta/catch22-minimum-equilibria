@@ -2,7 +2,7 @@
 
 Labels: **[Proven]** human proof · **[Computational]** enumeration/SAT,
 exact only within stated scope · **[Candidate]** · **[Failed]** ·
-**[Unresolved]**. Nothing published. Context: proof3/sink §2.3, §3.2, §4
+**[Unresolved]**. Context: proof3/sink §2.3, §3.2, §4
 (binary one-terminal-move claim reduced to decision-list acyclicity,
 unresolved there; exhaustive 766,409,520 lists, m≤5 T=4 n≤3 etc., 0 cyclic).
 
@@ -310,7 +310,7 @@ UNSAT at k=6, n=3, T=4, L=3,4,5 (results/z3_crosscheck.log).
   all (binary), so any sink-SCC counterexample must use a position with
   no terminal move (binary case).
 
-Nothing published. Reproduce: `.venv/bin/python verify.py --sat`;
+Reproduce: `.venv/bin/python verify.py --sat`;
 `.venv/bin/python run_sat_sweep.py`; `cc -O3 -o chain_exhaustive
 chain_exhaustive.c && .venv/bin/python run_exhaustive.py`.
 (venv: python-sat, z3-solver.)
