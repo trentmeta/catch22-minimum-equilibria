@@ -126,6 +126,8 @@ claimed.
 - `docs/WRITEUP.md` — definitions, theorems, evidence, prior art, limits.
 - `docs/AUDIT.md` — Phase-1 audit + independent SAT verification.
 - `docs/STRUCTURE.md`, `docs/independent-review.md` — structural analysis.
+- `docs/ERRATUM-disarming.md` — correction: disarming lemma L3 is false;
+  dependent claims withdrawn as unproved; headline minima unaffected.
 - `code/` — CP-SAT search (`cp_min.py`, `cp_variant.py`), independent
   Boolean SAT encoding (`sat_verify.py`, `sat_joint.py`), brute-force
   checkers (`check_class.py`, `verify_independent.py`), preference
@@ -171,8 +173,9 @@ the encoding is parametric in m. Quotient minimum is also 1.
 
 ## Limitations
 
-- No solver-free proof of the lower bounds 1 and 3 (partial human proof
-  in `docs/`).
+- No complete human proof of the lower bounds 1 and 3 is claimed in this
+  repository (partial human proof in `docs/`); the m=5 bounds are also
+  confirmed by solver-free exhaustive enumeration.
 - No DRAT certificates; UNSAT rests on two SAT engines (2/2/1), one SAT
   engine plus CP-SAT and preference enumeration (3/1/1), and encoding
   validation against brute force.
@@ -181,5 +184,6 @@ the encoding is parametric in m. Quotient minimum is also 1.
 
 ## License
 
-To be chosen by the repository owner before publication (MIT suggested
-for code; CC BY 4.0 suggested for text/certificates).
+Code is licensed under the MIT License (`LICENSE`).
+Research documents and written materials are licensed under CC BY 4.0
+(`LICENSE-docs`).

@@ -1,3 +1,6 @@
+Erratum (2026-12-16): Lemma L3 below is false — see
+`docs/ERRATUM-disarming.md`. Headline minima are unaffected.
+
 # Independent structural review: Catch-22 m=5, class S, 3/1/1 vs 2/2/1
 
 Scope: challenge the candidate gatekeeper mechanism in `STRUCTURE.md` /
