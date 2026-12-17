@@ -2,7 +2,7 @@
 
 Labels: **[Proven]** human proof · **[Computational]** enumeration/SAT,
 exact only within stated scope · **[Candidate]** · **[Failed]** ·
-**[Unresolved]**. Nothing published. Context: proof3/sink §2.3, §3.2, §4
+**[Unresolved]**. Context: proof3/sink §2.3, §3.2, §4
 (binary one-terminal-move claim reduced to decision-list acyclicity,
 unresolved there; exhaustive 766,409,520 lists, m≤5 T=4 n≤3 etc., 0 cyclic).
 
