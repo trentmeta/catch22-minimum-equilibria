@@ -1,0 +1,3 @@
+# Sink boundary — DRAFT
+Define boundary explicitly; differs from Goemans et al. 2005 sink equilibrium (no outgoing arcs).
+[Proven] |S|=3,4(rectangle),5 boundary>=2 all m,n,T. [Proven modulo prior chain+finite enumeration] |S|=6 boundary>=2, minimal sink |S|>=7, dependencies waves13-18 named in milestone package. [Proven modulo lemmas+enumeration] covering |S|=7 boundary-0 excluded 10 types. [Unresolved] boundary-1 |S|=7 large support, tightness. [Computational] stated UNSAT scopes only, incl. shapes322 m8 7,560/7,560, covering-7 contracted m<=8, m9 cumulative 14,538 UNSAT wave25. No priority claim, see PRIOR-ART-GATE.md.
