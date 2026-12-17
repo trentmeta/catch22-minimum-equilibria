@@ -1,4 +1,4 @@
-# Prior-art gate — 2026-12-17, DRAFT NOT PUBLISHED
+# Prior-art gate — 2026-12-17
 
 Verdict: **No exact match found for decision-list, sink-boundary bound, or 1/3/1 minima in literature/arXiv, GitHub/GitLab, Zenodo/OEIS/claim boards searched. Priority UNCERTAIN. No novelty/first/discovery claim allowed.**
 
