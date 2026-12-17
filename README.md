@@ -1,5 +1,9 @@
 # Minimum Nash-equilibrium counts in small terminal DG games (Catch-22 / C0)
 
+## Milestone 2026-12-17
+
+Found independently, priority uncertain, no novelty claim. See docs/MILESTONE-2026-12-17.md C0 open.
+
 Exact small-class minima for the minimum number of pure stationary Nash
 equilibria (NE) in a structural class of terminal deterministic graphical
 (DG) games, with independently checked computational lower bounds and
