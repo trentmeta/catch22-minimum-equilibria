@@ -310,7 +310,7 @@ UNSAT at k=6, n=3, T=4, L=3,4,5 (results/z3_crosscheck.log).
   all (binary), so any sink-SCC counterexample must use a position with
   no terminal move (binary case).
 
-Nothing published. Reproduce: `.venv/bin/python verify.py --sat`;
+Reproduce: `.venv/bin/python verify.py --sat`;
 `.venv/bin/python run_sat_sweep.py`; `cc -O3 -o chain_exhaustive
 chain_exhaustive.c && .venv/bin/python run_exhaustive.py`.
 (venv: python-sat, z3-solver.)
