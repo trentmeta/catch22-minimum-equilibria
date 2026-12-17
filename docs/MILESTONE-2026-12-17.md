@@ -1,4 +1,4 @@
-# Catch-22 milestone update — DRAFT, NOT PUBLISHED
+# Catch-22 milestone update — published 2026-12-17
 
 Date prepared: 2026-12-17. C0 (terminal Catch-22) is still open. No counterexample found. No novelty/priority claim is made; see PRIOR-ART-GATE.md.
 
