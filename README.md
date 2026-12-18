@@ -3,6 +3,10 @@
 ## Milestone 2026-12-17
 
 Found independently, priority uncertain, no novelty claim. See docs/MILESTONE-2026-12-17.md C0 open.
+##  Update  2026-12-18  -  waves  22-30
+
+C0  still  open,  no  counterexample,  found  independently,  priority  uncertain,  no  novelty  claim.  See  `docs/WAVES22-30.md`,  `docs/PRIOR-ART-GATE-WAVES22-30.md`,  `docs/CORRECTIONS-ADDENDUM.md`,  and  `docs/SINK-BOUNDARY-UPDATE.md`.
+
 
 Exact small-class minima for the minimum number of pure stationary Nash
 equilibria (NE) in a structural class of terminal deterministic graphical
