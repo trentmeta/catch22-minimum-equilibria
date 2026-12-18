@@ -7,6 +7,29 @@ Found independently, priority uncertain, no novelty claim. See docs/MILESTONE-20
 
 C0  still  open,  no  counterexample,  found  independently,  priority  uncertain,  no  novelty  claim.  See  `docs/WAVES22-30.md`,  `docs/PRIOR-ART-GATE-WAVES22-30.md`,  `docs/CORRECTIONS-ADDENDUM.md`,  and  `docs/SINK-BOUNDARY-UPDATE.md`.
 
+## Correction and update 2026-12-18 - C3/C4, Kukushkin, a/1/1
+
+C0 still open, no counterexample, found independently, priority
+uncertain, no novelty claim. See
+`docs/CORRECTION-AND-A11-2026-12-18.md`. In brief: contribution lemmas
+(C3)/(C4) in `docs/HUMAN-PROOF-311.md` §2 needed a `V(1,1)=4` qualifier
+for their exact counts (unqualified exact counts **[Failed]**; 3/1/1
+result unaffected **[Proven]**). Decision-list acyclicity
+(`docs/DECISION-LIST.md`) is a direct application of Kukushkin's
+simple-game-form theorem (MPRA 11802, 2008; Int. J. Game Theory 40(1),
+2011); no novelty claimed for it. Owners (a,1,1), every a >= 2, any
+start owner, have exact minimum #NE **3** in class S, distinct-edge
+(quotient) counting **[Proven]** — extending 3/1/1 — with labelled-slot
+#NE >= 3 **[Proven]** and labelled exact 3 attained for
+majority-at-start (every a) and a=2 singleton-start; labelled attaining
+examples for singleton start, a > 2 are **[Unresolved]**. The a/1/1
+proof came from an external review supplied 2026-12-18 and was audited
+here; see the correction doc for attribution. Owner-split threshold:
+with >= 2 players owning >= 2 and the start owner owning >= 2 there is
+a 1-NE example for every such split **[Proven construction]**; with a
+singleton start owner and the others owning >= 2, (1,b,c), there is a
+2-NE example for every such split **[Proven construction]**, (1,2,2)
+exact min 2 **[Computational]**, general lower bound **[Unresolved]**.
 
 Exact small-class minima for the minimum number of pure stationary Nash
 equilibria (NE) in a structural class of terminal deterministic graphical
@@ -151,7 +174,15 @@ claimed.
 
 ## Prior art
 
-- Gurvich 2021, Catch 22 formulation: https://arxiv.org/abs/2111.06278
+- Kukushkin 2008/2011, simple game forms have the finite improvement
+  property; decision-list acyclicity is a direct application, not new:
+  MPRA Paper No. 11802, printed p. 10, eq. (3.2), Theorem 3.3;
+  Int. J. Game Theory 40(1), 2011, 147-177,
+  doi:10.1007/s00182-010-0231-0. See
+  `docs/CORRECTION-AND-A11-2026-12-18.md` §2. Boros et al. 2012
+  cycle-with-exit examples are uniform (all initial positions), lazy,
+  best-response dynamics, separate from unrestricted improvements at a
+  fixed initial position.- Gurvich 2021, Catch 22 formulation: https://arxiv.org/abs/2111.06278
 - Butyrin–Gurvich–Lutsenko–Naumova–Peskin 2024, multistage Catch-22
   disproved; unique-cyclic and C0 open: https://arxiv.org/abs/2406.14587
 - Boros–Gurvich–Makino 2025, play-once NE; terminal |T| ≤ 3 NE; |T| ≥ 4
@@ -181,8 +212,12 @@ the encoding is parametric in m. Quotient minimum is also 1.
 
 ## Limitations
 
-- No complete human proof of the lower bounds 1 and 3 is claimed in this
-  repository (partial human proof in `docs/`); the m=5 bounds are also
+- Human proof status: the a/1/1 lower bound #NE >= 3 (every a >= 2,
+  any start owner, distinct-edge; labelled >= 3) is **[Proven]** in
+  `docs/CORRECTION-AND-A11-2026-12-18.md` §3, which includes 3/1/1;
+  the min-1 lower bounds (2/2/1, 2/2/2) remain [Computational], also
+  confirmed at m=5 by solver-free exhaustive enumeration. No complete
+  human proof of the min-1 bounds is claimed.  repository (partial human proof in `docs/`); the m=5 bounds are also
   confirmed by solver-free exhaustive enumeration.
 - No DRAT certificates; UNSAT rests on two SAT engines (2/2/1), one SAT
   engine plus CP-SAT and preference enumeration (3/1/1), and encoding
