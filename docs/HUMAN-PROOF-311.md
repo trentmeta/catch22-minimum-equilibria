@@ -72,6 +72,15 @@ utilities are distinct, so negations are strict reversals.
 
 ## 2. Contribution lemmas [Proven]
 
+> **Correction 2026-12-18.** (C3) and (C4) below originally stated exact
+> contribution counts without qualification; unqualified, those exact
+> counts are **[Failed]** (an `N1` pattern can contribute 3 and an `N2`
+> pattern 2, via slice 11, when `V(1,1) != 4`). The statements below
+> now carry the qualifier `V(1,1)=4` for the exact counts and the
+> unqualified lower bounds. §5 uses (C3)/(C4) only inside case
+> `V(1,1)=4`, so the 3/1/1 lower-bound proof is unaffected. See
+> `CORRECTION-AND-A11-2026-12-18.md` §1 for counterexamples.
+
 Each is a direct check from the outcome table: A-optimality in the slice,
 plus B's flip outcome and C's flip outcome read from the table.
 
@@ -91,11 +100,9 @@ else `=1`.
 `CB1`: if `gamma_1`, NE in slice 01; else if not `beta_1`, NE in
 slice 00; else if `delta`, NE in slice 10; else NE in slice 11.
 
-**(C3)** Types `N1`, `B1` (these force `V(0,1)=3`): contribution 2.
-`N1`: slices 00, 01 (outcome 1, flips change nothing).
-`B1`: slices 10, 11 if `beta_1`, else slices 00, 01.
+**(C3)** Types `N1`, `B1` (these force `V(0,1)=3`): contribution `>= 2`, and exactly 2 in case `V(1,1)=4`. `N1`: slices 00, 01 (outcome 1, flips change nothing), and also slice 11 when `V(1,1)=3`. `B1`: slices 10, 11 if `beta_1`, else slices 00, 01 (the `B1` count is exact unqualified, since `B1` forces `V(1,1)=4`).
 
-**(C4)** In case `V(0,1)=2`: type `N2` contribution exactly 1 (slice 01);
+**(C4)** In case `V(0,1)=2`: type `N2` contribution `>= 1` (slice 01), exactly 1 in case `V(1,1)=4`, and 2 (slices 01, 11) when `V(1,1)=2`; type `B2` contribution 2 if `beta_2` (slices 10, 11), else 1 (slice 01), exact unqualified since `B2` forces `V(1,1)=4`.
 type `B2` contribution 2 if `beta_2` (slices 10, 11), else 1 (slice 01).
 
 **(C5)** Type `BC1`: if `V(0,1)=1`, contribution `>=1` — slice 10 if

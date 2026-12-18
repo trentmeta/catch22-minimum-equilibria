@@ -6,6 +6,25 @@ exact only within stated scope · **[Candidate]** · **[Failed]** ·
 (binary one-terminal-move claim reduced to decision-list acyclicity,
 unresolved there; exhaustive 766,409,520 lists, m≤5 T=4 n≤3 etc., 0 cyclic).
 
+> **Prior-art attribution, added 2026-12-18.** Decision-list acyclicity
+> (Theorem 1 below) is a direct application of Kukushkin's theorem
+> that every simple game form has the finite improvement property
+> (N. S. Kukushkin, "Acyclicity of improvements in finite game forms",
+> MPRA Paper No. 11802, 2008, printed p. 10, eq. (3.2) and Theorem 3.3;
+> journal version, International Journal of Game Theory 40(1), 2011,
+> 147-177, doi:10.1007/s00182-010-0231-0): order each player's full
+> bit-vector strategies by their earliest selected exit, all-pass last,
+> pointer = terminal of the first selected exit or the fallback; the
+> earliest strategy yields the decision-list outcome, so the form is
+> simple. No novelty is claimed for decision-list acyclicity; the
+> induction proof below is retained as an independent proof. The
+> binary one-terminal-move corollary (§3) additionally uses the
+> fixed-initial-position continue-orbit reduction. Boros et al. (2012)
+> uniform/lazy/best-response cycle examples are a different, uniform
+> (all initial positions) dynamics and are kept separate from
+> unrestricted improvements at a fixed initial position. See
+> `CORRECTION-AND-A11-2026-12-18.md` §2.
+
 ## Headline
 
 1. **Decision-list improvement graph is acyclic for all k, n, T, owner

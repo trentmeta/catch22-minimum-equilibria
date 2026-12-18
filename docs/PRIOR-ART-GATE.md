@@ -17,3 +17,26 @@ Closest prior art, must cite:
 Recommended wording: "found independently; not aware of these statements in published literature; priority uncertain."
 
 Before publishing: obtain Boros 2012 full text, direct arXiv listing recheck, repeat search.
+
+## Correction 2026-12-18
+
+The verdict above is superseded for decision lists: an exact precedent
+was found after this gate was written. Decision-list acyclicity is a
+direct application of Kukushkin, "Acyclicity of improvements in finite
+game forms", MPRA Paper No. 11802 (2008), printed p. 10, eq. (3.2),
+Theorem 3.3; journal version Int. J. Game Theory 40(1) (2011) 147-177,
+doi:10.1007/s00182-010-0231-0. No novelty claim for decision-list
+acyclicity. Boros et al. 2012 full text has since been read: §§2.7-2.9
+and §3 concern lazy uniformly best-response (uniform, all initial
+positions) dynamics, separate from unrestricted fixed-initial-position
+improvements. For the a/1/1 exact minimum 3 (a >= 2, any start owner,
+distinct-edge) and the owner-split threshold added 2026-12-18, no
+exact match was found in the sources checked for this correction
+(literature/arXiv on terminal DG games including Gurvich 2111.06278
+and Boros-Gurvich-Makino 2503.17387, Kukushkin simple game forms, and
+GitHub/web multiplicity phrasings); internal terminology (class S,
+owner counts) may hide equivalent results under other names, GitHub/
+GitLab/Zenodo/OEIS coverage is not exhaustive, and the Kukushkin
+journal-version internal numbering was not read (paywalled).
+**Priority remains UNCERTAIN. No novelty/first/discovery claim is
+allowed.** See `CORRECTION-AND-A11-2026-12-18.md`.
