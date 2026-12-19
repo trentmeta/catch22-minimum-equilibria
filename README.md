@@ -31,6 +31,13 @@ singleton start owner and the others owning >= 2, (1,b,c), there is a
 2-NE example for every such split **[Proven construction]**, (1,2,2)
 exact min 2 **[Computational]**, general lower bound **[Unresolved]**.
 
+## Audit status 2026-12-19
+
+C0 still open, no counterexample, found independently, priority
+uncertain, no novelty claim. Later internal work is under audit and
+not published here; the prior-art gate is not clean. See
+`docs/AUDIT-STATUS-2026-12-19.md`.
+
 Exact small-class minima for the minimum number of pure stationary Nash
 equilibria (NE) in a structural class of terminal deterministic graphical
 (DG) games, with independently checked computational lower bounds and
@@ -182,7 +189,8 @@ claimed.
   `docs/CORRECTION-AND-A11-2026-12-18.md` §2. Boros et al. 2012
   cycle-with-exit examples are uniform (all initial positions), lazy,
   best-response dynamics, separate from unrestricted improvements at a
-  fixed initial position.- Gurvich 2021, Catch 22 formulation: https://arxiv.org/abs/2111.06278
+  fixed initial position.
+- Gurvich 2021, Catch 22 formulation: https://arxiv.org/abs/2111.06278
 - Butyrin–Gurvich–Lutsenko–Naumova–Peskin 2024, multistage Catch-22
   disproved; unique-cyclic and C0 open: https://arxiv.org/abs/2406.14587
 - Boros–Gurvich–Makino 2025, play-once NE; terminal |T| ≤ 3 NE; |T| ≥ 4
@@ -194,14 +202,16 @@ edge-symmetric terminal games: Boros–Gurvich 2003;
 Boros–Franciosa–Gurvich–Vyalyi 2024, https://arxiv.org/abs/2202.11554),
 and NE-free examples pin the minimum at 0 for non-terminal classes
 (Boros–Gurvich–Milanič–Oudalov–Vičić 2018; Gurvich–Oudalov 2014,
-https://arxiv.org/abs/1411.0349). No prior work was found (arXiv/web
-search, Dec 2026) computing an exact minimum NE count greater than 1,
-exact minima over a restricted class of terminal games with |T| = 4, or
-identifying the majority-control/terminal-realization effect in §"Why
-1 vs 3". Class `S` is bespoke, so part of the novelty is definitional;
-the substantive claim is the min-3 lower bound and its mechanism.
-Absence in indexed sources is not proof of novelty; the claim is only
-"no prior art found".
+https://arxiv.org/abs/1411.0349). No exact match was found in the sources checked (arXiv and web search,
+2026-12-16 to 2026-12-19; see `docs/PRIOR-ART-GATE.md`,
+`docs/PRIOR-ART-GATE-WAVES22-30.md`, and
+`docs/AUDIT-STATUS-2026-12-19.md`) for an exact minimum NE count
+greater than 1, exact minima over a restricted class of terminal
+games with |T| = 4, or the majority-control/terminal-realization
+effect in §"Why 1 vs 3". Class `S` is a bespoke restriction, so the
+minima are minima over `S` only. The prior-art gate is not clean:
+absence in indexed sources is not proof of novelty, priority is
+uncertain, and no novelty or first claim is made.
 
 m=6 (2/2/2) lower bound: CP-SAT `#NE <= 0` INFEASIBLE (775.7 s, capped +
 slot symmetry + hint; hint does not affect correctness) and independently
@@ -217,8 +227,8 @@ the encoding is parametric in m. Quotient minimum is also 1.
   `docs/CORRECTION-AND-A11-2026-12-18.md` §3, which includes 3/1/1;
   the min-1 lower bounds (2/2/1, 2/2/2) remain [Computational], also
   confirmed at m=5 by solver-free exhaustive enumeration. No complete
-  human proof of the min-1 bounds is claimed.  repository (partial human proof in `docs/`); the m=5 bounds are also
-  confirmed by solver-free exhaustive enumeration.
+  human proof of the min-1 bounds is claimed. The m=5 bounds are also confirmed by
+  solver-free exhaustive enumeration.
 - No DRAT certificates; UNSAT rests on two SAT engines (2/2/1), one SAT
   engine plus CP-SAT and preference enumeration (3/1/1), and encoding
   validation against brute force.
@@ -230,3 +240,9 @@ the encoding is parametric in m. Quotient minimum is also 1.
 Code is licensed under the MIT License (`LICENSE`).
 Research documents and written materials are licensed under CC BY 4.0
 (`LICENSE-docs`).
+
+This project was developed with AI assistance (Muse, and an external
+AI review supplied 2026-12-18 for the (a,1,1) proof and the C3/C4 and
+Kukushkin corrections; see `docs/CORRECTION-AND-A11-2026-12-18.md`).
+AI output is not external peer review. Results carry the status
+labels above; [Unresolved] items are not claimed.
