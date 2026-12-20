@@ -241,7 +241,7 @@ Code is licensed under the MIT License (`LICENSE`).
 Research documents and written materials are licensed under CC BY 4.0
 (`LICENSE-docs`).
 
-This project was developed with AI assistance (Muse, and an external
+This project was developed with AI assistance (including an external
 AI review supplied 2026-12-18 for the (a,1,1) proof and the C3/C4 and
 Kukushkin corrections; see `docs/CORRECTION-AND-A11-2026-12-18.md`).
 AI output is not external peer review. Results carry the status
